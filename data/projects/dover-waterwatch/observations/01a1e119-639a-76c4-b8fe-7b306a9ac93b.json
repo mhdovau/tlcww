@@ -1,0 +1,140 @@
+{
+  "@context": "/contexts/Observation",
+  "@id": "/observations/01a1e119-639a-76c4-b8fe-7b306a9ac93b",
+  "@type": "Observation",
+  "comments": null,
+  "createdAt": "2026-11-15T21:24:59+00:00",
+  "datasheet": {
+    "@id": "/datasheets/019ef6d9-c87c-75ef-b265-185dce3506bd",
+    "@type": "Datasheet",
+    "createdAt": "2026-06-23T23:38:48+00:00",
+    "dateFormat": "start_end_minutes",
+    "name": "Dover and Surrounds Adhoc",
+    "updatedAt": "2026-06-24T01:50:09+00:00"
+  },
+  "durationSetup": null,
+  "durationTravel": null,
+  "featuredPhoto": {
+    "@id": "/file_objects/01a1e119-61b2-77f6-b4da-2b72e046f5c7",
+    "@type": "https://schema.org/MediaObject",
+    "createdAt": "2026-11-15T21:24:58+00:00",
+    "localFile": "files/photos_and_files/01a1e119-61b2-77f6-b4da-2b72e046f5c7-b483eb0601e52cbce505120b1aeb791cccedff1e.jpg",
+    "path": "https://citsci-prod2.s3.amazonaws.com/uploads/02c6b8db-77c7-40b1-96d2-ce97d7d4f1ff/b483eb0601e52cbce505120b1aeb791cccedff1e.jpg",
+    "updatedAt": "2026-11-15T21:24:59+00:00"
+  },
+  "files": [],
+  "id": "01a1e119-639a-76c4-b8fe-7b306a9ac93b",
+  "isPrivate": false,
+  "lngLat": {
+    "lat": -43.31235,
+    "lng": 147.04628,
+    "privacy": null
+  },
+  "location": {
+    "@id": "/areas/019ef742-d38e-7448-836b-3579657f8e7e",
+    "@type": "Area",
+    "createdAt": "2026-06-24T01:33:32+00:00",
+    "id": "019ef742-d38e-7448-836b-3579657f8e7e",
+    "lngLat": {
+      "lat": -43.31235,
+      "lng": 147.04628,
+      "privacy": null
+    },
+    "name": "Glenbervie Rivulet",
+    "updatedAt": "2026-11-15T21:24:59+00:00"
+  },
+  "observationEndedAt": null,
+  "observedAt": "2026-11-16T08:23:37+00:00",
+  "project": {
+    "@id": "/projects/ac46a1a9-6755-486d-847c-a4249734819d",
+    "@type": "Project",
+    "createdAt": "2024-06-18T12:06:05+00:00",
+    "id": "ac46a1a9-6755-486d-847c-a4249734819d",
+    "isPrivate": false,
+    "isSciStarter": true,
+    "isSciStarterParticipation": false,
+    "locationPrivacy": null,
+    "name": "Dover Waterwatch",
+    "sciStarterID": 100009222,
+    "updatedAt": "2026-11-15T21:24:59+00:00",
+    "urlField": "dover-waterwatch"
+  },
+  "records": [
+    {
+      "@id": "/observation_records/2788412",
+      "@type": "ObservationRecord",
+      "createdAt": "2026-11-15T21:24:59+00:00",
+      "datasheetRecord": {
+        "@id": "/datasheet_records/16901",
+        "@type": "DatasheetRecord",
+        "createdAt": "2026-06-23T23:44:14+00:00",
+        "updatedAt": "2026-06-23T23:46:40+00:00"
+      },
+      "description": null,
+      "files": [],
+      "id": 2788412,
+      "isPrivate": false,
+      "label": "Observations",
+      "multiSelectOptionValues": [],
+      "optionValue": null,
+      "orderNumber": 1,
+      "organism": null,
+      "parentRecord": null,
+      "recordType": "textarea",
+      "records": [],
+      "updatedAt": "2026-11-15T21:24:59+00:00",
+      "value": "Flowing out to sea, algae"
+    },
+    {
+      "@id": "/observation_records/2788413",
+      "@type": "ObservationRecord",
+      "createdAt": "2026-11-15T21:24:59+00:00",
+      "datasheetRecord": {
+        "@id": "/datasheet_records/16902",
+        "@type": "DatasheetRecord",
+        "createdAt": "2026-06-23T23:44:14+00:00",
+        "updatedAt": "2026-06-23T23:46:40+00:00"
+      },
+      "description": null,
+      "files": [
+        {
+          "@id": "/file_objects/01a1e119-61b2-77f6-b4da-2b72e046f5c7",
+          "@type": "https://schema.org/MediaObject",
+          "createdAt": "2026-11-15T21:24:58+00:00",
+          "localFile": "files/photos_and_files/01a1e119-61b2-77f6-b4da-2b72e046f5c7-b483eb0601e52cbce505120b1aeb791cccedff1e.jpg",
+          "path": "https://citsci-prod2.s3.amazonaws.com/uploads/02c6b8db-77c7-40b1-96d2-ce97d7d4f1ff/b483eb0601e52cbce505120b1aeb791cccedff1e.jpg",
+          "updatedAt": "2026-11-15T21:24:59+00:00"
+        }
+      ],
+      "id": 2788413,
+      "isPrivate": false,
+      "label": "Photos",
+      "multiSelectOptionValues": [],
+      "optionValue": null,
+      "orderNumber": 2,
+      "organism": null,
+      "parentRecord": null,
+      "recordType": "image",
+      "records": [],
+      "updatedAt": "2026-11-15T21:24:59+00:00",
+      "value": "https://citsci-prod2.s3.amazonaws.com/uploads/02c6b8db-77c7-40b1-96d2-ce97d7d4f1ff/b483eb0601e52cbce505120b1aeb791cccedff1e.jpg"
+    }
+  ],
+  "updatedAt": "2026-11-15T21:24:59+00:00",
+  "user": {
+    "@id": "/users/02c6b8db-77c7-40b1-96d2-ce97d7d4f1ff",
+    "@type": "User",
+    "createdAt": "2024-06-18T04:24:45+00:00",
+    "displayName": "mhdoverlc",
+    "id": "02c6b8db-77c7-40b1-96d2-ce97d7d4f1ff",
+    "picture": {
+      "@id": "/file_objects/d0052a0a-f729-41f5-ad2b-d2e15b2de9fb",
+      "@type": "https://schema.org/MediaObject",
+      "createdAt": "2024-06-18T11:38:35+00:00",
+      "localFile": "files/photos_and_files/d0052a0a-f729-41f5-ad2b-d2e15b2de9fb-1abf568e8577ea3004cdac634e488f223527c0ff.jpeg",
+      "path": "https://citsci-prod2.s3.amazonaws.com/uploads/02c6b8db-77c7-40b1-96d2-ce97d7d4f1ff/1abf568e8577ea3004cdac634e488f223527c0ff.jpeg",
+      "updatedAt": "2024-06-18T11:38:35+00:00"
+    },
+    "updatedAt": "2026-06-19T12:59:47+00:00"
+  }
+}

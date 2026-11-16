@@ -41,7 +41,7 @@
       "privacy": null
     },
     "name": "Glenbervie Rivulet",
-    "updatedAt": "2026-08-04T03:39:03+00:00"
+    "updatedAt": "2026-11-15T21:24:59+00:00"
   },
   "observationEndedAt": "2026-06-24T09:40:33+00:00",
   "observedAt": "2026-06-24T09:40:00+00:00",
@@ -56,7 +56,7 @@
     "locationPrivacy": null,
     "name": "Dover Waterwatch",
     "sciStarterID": 100009222,
-    "updatedAt": "2026-11-03T07:52:03+00:00",
+    "updatedAt": "2026-11-15T21:24:59+00:00",
     "urlField": "dover-waterwatch"
   },
   "records": [

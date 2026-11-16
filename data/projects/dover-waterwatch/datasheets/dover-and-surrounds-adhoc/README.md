@@ -2,7 +2,7 @@
 
 _Auto-generated from the backup. Do not edit — regenerated each run._
 
-**Observations:** 7
+**Observations:** 8
 
 **Spreadsheet:** [observations.csv](observations.csv) — every observation below as a table, one row each, one column per field.
 
@@ -12,6 +12,16 @@ _Auto-generated from the backup. Do not edit — regenerated each run._
 - **Photos** — `image`
 
 ## Observations
+
+### 2026-11-16T08:23:37+00:00 — Glenbervie Rivulet
+**Observer:** mhdoverlc  ·  **Location:** -43.31235, 147.04628  ·  **ID:** `01a1e119-639a-76c4-b8fe-7b306a9ac93b`
+
+[![01a1e119-61b2-77f6-b4da-2b72e046f5c7-b483eb0601e52cbce505120b1aeb791cccedff1e.jpg](../../../../files/photos_and_files/01a1e119-61b2-77f6-b4da-2b72e046f5c7-b483eb0601e52cbce505120b1aeb791cccedff1e.jpg)](../../../../files/photos_and_files/01a1e119-61b2-77f6-b4da-2b72e046f5c7-b483eb0601e52cbce505120b1aeb791cccedff1e.jpg)
+
+| Field | Value |
+| --- | --- |
+| Observations | Flowing out to sea, algae |
+| Photos | [![01a1e119-61b2-77f6-b4da-2b72e046f5c7-b483eb0601e52cbce505120b1aeb791cccedff1e.jpg](../../../../files/photos_and_files/01a1e119-61b2-77f6-b4da-2b72e046f5c7-b483eb0601e52cbce505120b1aeb791cccedff1e.jpg)](../../../../files/photos_and_files/01a1e119-61b2-77f6-b4da-2b72e046f5c7-b483eb0601e52cbce505120b1aeb791cccedff1e.jpg) |
 
 ### 2026-11-03T18:50:47+00:00
 **Observer:** mhdoverlc  ·  **Location:** -43.313011631, 147.03889344  ·  **ID:** `01a1a064-cff5-7377-be1f-a7356ffbd041`
