@@ -2,23 +2,23 @@
   "account_display_name": "DL W",
   "account_email": "stadia_strolls.2s@icloud.com",
   "api_base": "https://api.citsci.org",
-  "completed_at": "2026-11-16T20:42:44.447433+00:00",
+  "completed_at": "2026-12-19T15:38:39.416172+00:00",
   "counts": {
     "csv_extracts": 5,
     "datasheet_records": 38,
     "datasheets": 3,
-    "files": 163,
-    "files_downloaded": 1,
+    "files": 171,
+    "files_downloaded": 8,
     "files_orphaned": 1,
-    "files_referenced": 162,
-    "files_unchanged": 161,
+    "files_referenced": 170,
+    "files_unchanged": 162,
     "locations": 142,
-    "observation_records": 561,
-    "observations": 86,
+    "observation_records": 614,
+    "observations": 90,
     "observations_orphaned": 0,
     "projects": 1
   },
-  "duration_seconds": 74.7,
+  "duration_seconds": 77.4,
   "field_name_merges": {
     "dover-waterwatch/dover-landcare-water-quality": {
       "conflicts": [],
@@ -39,7 +39,7 @@
       "unresolved": {}
     }
   },
-  "generated_at": "2026-11-16T20:41:29.754845+00:00",
+  "generated_at": "2026-12-19T15:37:22.025965+00:00",
   "include_private_fields": false,
   "orphaned_observations": [],
   "private_fields": {

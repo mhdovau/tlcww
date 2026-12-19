@@ -41,7 +41,7 @@
       "privacy": null
     },
     "name": "DOV070 Dover Rivulet Huon Highway",
-    "updatedAt": "2026-10-31T04:02:04+00:00"
+    "updatedAt": "2026-12-19T05:27:59+00:00"
   },
   "observationEndedAt": null,
   "observedAt": "2026-06-14T11:02:00+00:00",
@@ -56,7 +56,7 @@
     "locationPrivacy": null,
     "name": "Dover Waterwatch",
     "sciStarterID": 100009222,
-    "updatedAt": "2026-11-15T21:24:59+00:00",
+    "updatedAt": "2026-12-19T06:10:19+00:00",
     "urlField": "dover-waterwatch"
   },
   "records": [

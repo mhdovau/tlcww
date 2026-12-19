@@ -2,7 +2,7 @@
 
 _Auto-generated from the backup. Do not edit — regenerated each run._
 
-**Observations:** 20
+**Observations:** 24
 
 **Spreadsheet:** [observations.csv](observations.csv) — every observation below as a table, one row each, one column per field.
 
@@ -48,6 +48,91 @@ Older observations recorded some fields under different names. The CSV extract m
 - `Temperature (C)` → **Water Temperature (C)** (alias)
 
 ## Observations
+
+### 2026-12-19T16:37:53+00:00 — ESP100 Esperance River Cableway Above Dover Water Intake
+**Observer:** mhdoverlc  ·  **Location:** -43.334185, 146.9657096  ·  **ID:** `01a28cec-3371-70ed-93e7-7328762c1a41`
+
+[![01a28cec-240d-7668-8e7e-0742d2e84dc0-66bc7499c3491611b16d2a7a03ea05c0793bb2d3.jpg](../../../../files/photos_and_files/01a28cec-240d-7668-8e7e-0742d2e84dc0-66bc7499c3491611b16d2a7a03ea05c0793bb2d3.jpg)](../../../../files/photos_and_files/01a28cec-240d-7668-8e7e-0742d2e84dc0-66bc7499c3491611b16d2a7a03ea05c0793bb2d3.jpg)
+
+| Field | Value |
+| --- | --- |
+| Monitor's Initials (or alias) - PUBLIC | mh kh |
+| Water Depth (cm) | 95 |
+| Width (cm) | 20000 |
+| Flowing | Low |
+| Rainfall Last 24h (mm) | 0 |
+| Air Temperature (C) | 19 |
+| pH | 8.65 |
+| Water Temperature (C) | 17.6 |
+| Electrical Conductivity (mS / uS) | 78.3 |
+| Electrical Conductivity Unit | uS micro-Siemens |
+| Turbidity (NTU) | 1.8 |
+| Turbidity Measurement Type | 2100P Turbidimeter |
+| Site Conditions Photograph - PUBLIC | [![01a28cec-240d-7668-8e7e-0742d2e84dc0-66bc7499c3491611b16d2a7a03ea05c0793bb2d3.jpg](../../../../files/photos_and_files/01a28cec-240d-7668-8e7e-0742d2e84dc0-66bc7499c3491611b16d2a7a03ea05c0793bb2d3.jpg)](../../../../files/photos_and_files/01a28cec-240d-7668-8e7e-0742d2e84dc0-66bc7499c3491611b16d2a7a03ea05c0793bb2d3.jpg) [![01a28cec-3095-7bce-921e-3daf43cbaf55-521f1aed7d60484f0eefb0a3fb635652cd4bc7b8.jpg](../../../../files/photos_and_files/01a28cec-3095-7bce-921e-3daf43cbaf55-521f1aed7d60484f0eefb0a3fb635652cd4bc7b8.jpg)](../../../../files/photos_and_files/01a28cec-3095-7bce-921e-3daf43cbaf55-521f1aed7d60484f0eefb0a3fb635652cd4bc7b8.jpg) |
+
+### 2026-12-19T16:19:36+00:00 — DOV070 Dover Rivulet Huon Highway
+**Observer:** mhdoverlc  ·  **Location:** -43.2976765, 147.0103537  ·  **ID:** `01a28cc5-710a-7c90-bd39-64d1de534289`
+
+[![01a28cc4-d818-746e-adae-6d5bead975be-caa15a1ccb011e2ed1b919f0cf713ecd8e980e69.jpg](../../../../files/photos_and_files/01a28cc4-d818-746e-adae-6d5bead975be-caa15a1ccb011e2ed1b919f0cf713ecd8e980e69.jpg)](../../../../files/photos_and_files/01a28cc4-d818-746e-adae-6d5bead975be-caa15a1ccb011e2ed1b919f0cf713ecd8e980e69.jpg)
+
+| Field | Value |
+| --- | --- |
+| Monitor's Initials (or alias) - PUBLIC | mh kh |
+| Water Depth (cm) | 15 |
+| Width (cm) | 15 |
+| Flowing | Little flow |
+| Rainfall Last 24h (mm) | 0 |
+| Air Temperature (C) | 19 |
+| pH | 7.85 |
+| Water Temperature (C) | 14.5 |
+| Electrical Conductivity (mS / uS) | 292 |
+| Electrical Conductivity Unit | uS micro-Siemens |
+| Turbidity (NTU) | 21.2 |
+| Turbidity Measurement Type | 2100P Turbidimeter |
+| Site Conditions Photograph - PUBLIC | [![01a28cc4-d818-746e-adae-6d5bead975be-caa15a1ccb011e2ed1b919f0cf713ecd8e980e69.jpg](../../../../files/photos_and_files/01a28cc4-d818-746e-adae-6d5bead975be-caa15a1ccb011e2ed1b919f0cf713ecd8e980e69.jpg)](../../../../files/photos_and_files/01a28cc4-d818-746e-adae-6d5bead975be-caa15a1ccb011e2ed1b919f0cf713ecd8e980e69.jpg) [![01a28cc5-6dd2-7b43-89b2-4fbdf692b914-6158c1c7c36ca71e1f9b5695f8e2e8aefdfbac8f.jpg](../../../../files/photos_and_files/01a28cc5-6dd2-7b43-89b2-4fbdf692b914-6158c1c7c36ca71e1f9b5695f8e2e8aefdfbac8f.jpg)](../../../../files/photos_and_files/01a28cc5-6dd2-7b43-89b2-4fbdf692b914-6158c1c7c36ca71e1f9b5695f8e2e8aefdfbac8f.jpg) |
+
+### 2026-12-19T16:06:07+00:00 — DOV110 Dover Rivulet South Gate Market
+**Observer:** mhdoverlc  ·  **Location:** -43.3105898, 147.0170049  ·  **ID:** `01a28cb6-b91e-73d7-b0a1-1a4f25ad0ec9`
+
+[![01a28cb6-ad16-71c1-9a5c-f52f8018d63e-6b32e0f3670e1f0e081aa7c4d980640d6f81bb33.jpg](../../../../files/photos_and_files/01a28cb6-ad16-71c1-9a5c-f52f8018d63e-6b32e0f3670e1f0e081aa7c4d980640d6f81bb33.jpg)](../../../../files/photos_and_files/01a28cb6-ad16-71c1-9a5c-f52f8018d63e-6b32e0f3670e1f0e081aa7c4d980640d6f81bb33.jpg)
+
+| Field | Value |
+| --- | --- |
+| Monitor's Initials (or alias) - PUBLIC | mh kh |
+| Water Depth (cm) | 30 |
+| Width (cm) | 30 |
+| Flowing | Low |
+| Rainfall Last 24h (mm) | 0 |
+| Air Temperature (C) | 19 |
+| pH | 8.63 |
+| Water Temperature (C) | 13.9 |
+| Electrical Conductivity (mS / uS) | 549 |
+| Electrical Conductivity Unit | uS micro-Siemens |
+| Turbidity (NTU) | 8.49 |
+| Turbidity Measurement Type | 2100P Turbidimeter |
+| Site Conditions Photograph - PUBLIC | [![01a28cb6-ad16-71c1-9a5c-f52f8018d63e-6b32e0f3670e1f0e081aa7c4d980640d6f81bb33.jpg](../../../../files/photos_and_files/01a28cb6-ad16-71c1-9a5c-f52f8018d63e-6b32e0f3670e1f0e081aa7c4d980640d6f81bb33.jpg)](../../../../files/photos_and_files/01a28cb6-ad16-71c1-9a5c-f52f8018d63e-6b32e0f3670e1f0e081aa7c4d980640d6f81bb33.jpg) [![01a28cb6-b718-70ba-9a26-053707eb5d0d-0853c75cd0c5ed2b556533ae91f882923d87856f.jpg](../../../../files/photos_and_files/01a28cb6-b718-70ba-9a26-053707eb5d0d-0853c75cd0c5ed2b556533ae91f882923d87856f.jpg)](../../../../files/photos_and_files/01a28cb6-b718-70ba-9a26-053707eb5d0d-0853c75cd0c5ed2b556533ae91f882923d87856f.jpg) |
+
+### 2026-12-19T15:54:36+00:00 — DOV130 Dover Rivulet Lagoon Kent Beach Rd
+**Observer:** mhdoverlc  ·  **Location:** -43.3155877, 147.0230454  ·  **ID:** `01a28cab-bc66-7068-ba2c-3726d57eba55`
+
+[![01a28cab-b369-732a-8bb0-5ddf6a3c2690-a860417f5850722edb32199dcb03432907e8f74d.jpg](../../../../files/photos_and_files/01a28cab-b369-732a-8bb0-5ddf6a3c2690-a860417f5850722edb32199dcb03432907e8f74d.jpg)](../../../../files/photos_and_files/01a28cab-b369-732a-8bb0-5ddf6a3c2690-a860417f5850722edb32199dcb03432907e8f74d.jpg)
+
+| Field | Value |
+| --- | --- |
+| Monitor's Initials (or alias) - PUBLIC | MH kh |
+| Water Depth (cm) | 1.2 |
+| Width (cm) | 10000 |
+| Rainfall Last 24h (mm) | 0 |
+| Air Temperature (C) | 19 |
+| Further / ad-hoc Observations | Lagoon Quite low |
+| pH | 8.3 |
+| TDS (ppm) / salinity | — |
+| Water Temperature (C) | 21 |
+| Electrical Conductivity (mS / uS) | 42.4 |
+| Electrical Conductivity Unit | mS milli-Siemens |
+| Turbidity (NTU) | 3.22 |
+| Turbidity Measurement Type | 2100P Turbidimeter |
+| Site Conditions Photograph - PUBLIC | [![01a28cab-b369-732a-8bb0-5ddf6a3c2690-a860417f5850722edb32199dcb03432907e8f74d.jpg](../../../../files/photos_and_files/01a28cab-b369-732a-8bb0-5ddf6a3c2690-a860417f5850722edb32199dcb03432907e8f74d.jpg)](../../../../files/photos_and_files/01a28cab-b369-732a-8bb0-5ddf6a3c2690-a860417f5850722edb32199dcb03432907e8f74d.jpg) [![01a28cab-ba97-72cd-af28-40581ffaa15c-0f43bc376a19c4db956771eab8c09f38d9a6b19b.jpg](../../../../files/photos_and_files/01a28cab-ba97-72cd-af28-40581ffaa15c-0f43bc376a19c4db956771eab8c09f38d9a6b19b.jpg)](../../../../files/photos_and_files/01a28cab-ba97-72cd-af28-40581ffaa15c-0f43bc376a19c4db956771eab8c09f38d9a6b19b.jpg) |
 
 ### 2026-10-31T14:55:32+00:00 — DOV070 Dover Rivulet Huon Highway
 **Observer:** Erika B  ·  **Location:** -43.2976765, 147.0103537  ·  **ID:** `01a1901f-2aec-7f8c-a229-c25c8b71672e`
